@@ -1,0 +1,24 @@
+{
+  "frames": 350,
+  "visible_frames": 250,
+  "visible_lane_detection_rate": 0.8,
+  "missing_lane_abstention_rate": 1.0,
+  "center_mae_px": 1.2479005722159855,
+  "marker_precision": 1.0,
+  "marker_recall": 0.8571428571428571,
+  "marker_confusion_matrix": [
+    [
+      231,
+      0
+    ],
+    [
+      17,
+      102
+    ]
+  ],
+  "pid_final_abs_offset": 0.05346021129735863,
+  "baseline_final_abs_offset": 0.4555041887026414,
+  "sim_abstention_frames": 218,
+  "lane_unavailable_frames": 150,
+  "marker_guard_frames": 68
+}

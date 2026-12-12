@@ -1,0 +1,20 @@
+test_bad_frames (test_pipeline.PipelineTests.test_bad_frames) ... ok
+test_dashed (test_pipeline.PipelineTests.test_dashed) ... ok
+test_dim (test_pipeline.PipelineTests.test_dim) ... ok
+test_lanes (test_pipeline.PipelineTests.test_lanes) ... ok
+test_low_contrast (test_pipeline.PipelineTests.test_low_contrast) ... ok
+test_marker (test_pipeline.PipelineTests.test_marker) ... ok
+test_marker_guard (test_pipeline.PipelineTests.test_marker_guard) ... ok
+test_missing (test_pipeline.PipelineTests.test_missing) ... ok
+test_missing_guard (test_pipeline.PipelineTests.test_missing_guard) ... ok
+test_nonfinite_pid (test_pipeline.PipelineTests.test_nonfinite_pid) ... ok
+test_occluded (test_pipeline.PipelineTests.test_occluded) ... ok
+test_pid (test_pipeline.PipelineTests.test_pid) ... ok
+test_shadow (test_pipeline.PipelineTests.test_shadow) ... ok
+test_transform (test_pipeline.PipelineTests.test_transform) ... ok
+test_video (test_pipeline.PipelineTests.test_video) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.235s
+
+OK
